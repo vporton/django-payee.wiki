@@ -1,8 +1,8 @@
-`Transaction` model (an object representing a redirect from your server to the payment processor's server) has the following fields:
+`Transaction` model (an object representing a redirect from your server to the payment processor's server) with subclasses `SimpleTransaction` and `SubscriptionTransaction` has the following fields:
 
 * **processor** the payment processor.
 * **creation_date** an `auto_now_add` field
-* **item** the item (something sold) of this transaction
+* **item** the item (something sold) of this transaction (`SimpleItem` or `SubscriptiobnItem` for `SimpleTransaction` and `SubscriptionTransaction`)
 
 `Item` model (something sold) has the following fields:
 
