@@ -32,7 +32,7 @@ and create the view:
         item = SimpleItem.objects.create(product=product,
                                          currency='USD',  # optional
                                          price=17.99)
-        transaction = Transaction.objects.create(processor=processor, item=item)
+        transaction = SimpleTransaction.objects.create(processor=processor, item=item)
         return form.make_purchase_from_form(hash, transaction)
 
 Don't forget to create `MyPayPalForm` used in the above code:
