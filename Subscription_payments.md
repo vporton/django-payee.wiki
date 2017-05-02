@@ -1,4 +1,4 @@
-Subscription payments are created [like regular payments](Introduction) but with `SubscriptionItem` instead of `SimpleItem`:
+Subscription payments are created [like regular payments](Introduction) but with `SubscriptionItem` instead of `SimpleItem` and `SubscriptionTransaction` instead of `SimpleTransaction`:
 
     item = SubscriptionItem(product=product,
                             currency='EUR',
@@ -11,4 +11,7 @@ Subscription payments are created [like regular payments](Introduction) but with
     item.set_payment_date(datetime.date.today() + datetime.timedelta(days=30))
     item.start_trial()  # call only if trial_period_count != 0
 
-After creation of item call `item.set_payment_
+    transaction = SubscriptionTransaction.objects.create(processor=processor, item=item)
+    return form.make_purchase_from_form(hash, transaction)
+
+After creation of item call `item.set_payment_date()`. If the trial period is non-zero, call also `item.start_trial()`.
