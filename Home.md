@@ -1,4 +1,4 @@
-**Payee** is a Python Django package for accepting payments in Internet (currently PayPal is supported). It has great subscription payments support, as well as support for regular payments.
+**Debits** is a Python Django package for accepting payments in Internet (currently PayPal is supported). It has great subscription payments support, as well as support for regular payments.
 
 ## Features
 
