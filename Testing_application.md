@@ -1,4 +1,4 @@
-The testing application (`payee.payee_test`) also serves as a "template" explaining what structure real applications should have.
+The testing application (`debits.debits_test`) also serves as a "template" explaining what structure real applications should have.
 
 The testing application "sells" "Item 1", "Item 2", and "Item 3" payment plans each having a different price.
 
