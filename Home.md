@@ -38,6 +38,8 @@ Support for the following advanced features:
 
 ## Adjustment to the first days of a month
 
+_This feature was removed in `develop` branch of the software._
+
 in the case of 29, 30, or 31 date monthly payments or 29 Feb yearly payments we add up to 3 days to the trial period to move to the 1st date of the following month, in order not to meddle with such things as 31 Feb and make sure our behavior is the same for all payment processors (as I am not sure that all payment processors do the same thing in this situation).
 
 Use it like `item.adjust_dates()`.
