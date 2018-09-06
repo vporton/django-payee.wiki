@@ -68,6 +68,7 @@ When downgrading a plan, the difference paid in advance is lost. (Don't forget t
 
 ## Reference
 
+* [API docs](https://django-debits.readthedocs.io/en/latest/)
 * [Django settings variables](Settings_variables)
 
 ## Testing application
