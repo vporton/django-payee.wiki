@@ -19,7 +19,7 @@ Add `do-purchase` view to your `urls.py`:
 
     url(r'^pay$', views.purchase_view, name='do-purchase'),
 
-and create the view:
+and create the view (TODO: Outdated here, see the `debits.debits_base.views` for correct new code):
 
     def purchase_view(request):
         hash = request.POST.dict()
