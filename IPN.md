@@ -13,6 +13,6 @@ To use IPN, create a class like this:
         def on_subscription_canceled(self, POST, subscription):
             pass
 
-You can use `on_subscription_created()` and `on_subscription_canceled()` to start/stop (allow/disallow) a paid subscription service to your user. Note that in the current Payee version `on_subscription_created()` may be called when the subscription is already active and likewise `on_subscription_canceled()` may be called when the subscription is already inactive (that is these functions may be called more than once).
+You can use `on_subscription_created()` and `on_subscription_canceled()` to start/stop (allow/disallow) a paid subscription service to your user. Note that in the current Debits version `on_subscription_created()` may be called when the subscription is already active and likewise `on_subscription_canceled()` may be called when the subscription is already inactive (that is these functions may be called more than once).
 
 Note that you alternatively can check if the customer is subscribed now by `SubscriptionItem.quick_is_active(item_id)` or by (may be a little slower) `item.is_active()`.
