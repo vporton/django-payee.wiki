@@ -10,6 +10,6 @@ and two subclasses of `Purchase` (class denoting a particular purchase of an ite
 * `SimplePurchase` is a one-time sale
 * `SubscriptionPurchase` is a service to which one subscribes to pay regularly
 
-If the user is subscribed (say through PayPal) `SubscriptionItem.active_subscription` refers to `Subscription` object which describes this PayPal subscription.
+If the user is subscribed (say through PayPal) `SubscriptionPurchase.subscription_reference` refers to this PayPal subscription.
 
 If `SubscriptionItem.subscribed == False` then the subscription is in manual mode, that is despite the service is a subscription service, the user pays with regular payments (for example, he may pay for two months in advance).
