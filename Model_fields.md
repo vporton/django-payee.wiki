@@ -11,10 +11,6 @@
 * **currency** (usually `'USD'`) the payment currency. This field is ignored for manual mode recurring transactions
 * **price** price for the transaction. For recurring transactions it means price per recurring period
 
-`SimpleItem` model (an item which is paid once, not a subscription) has the following fields:
-
-* **paid** True if the product is paid (only for non-recurring transactions)
-
 `SubscriptionItem` model (an item which is paid as a subscription, for example each month) has the following fields:
 
 * `subscription_reference` the payment processor's subscription active for this item. If `active_subscription is None` then the item is in manual subscription mode, that is it can be paid with manual payments
@@ -36,6 +32,10 @@
 * **gratis** True if the service is offered for free
 * **reminders_sent** keeps which reminder emails were sent and which were not yet
 * **old_subscription** that purchase is automatically canceled when we receive a [notification](IPN) that our item is sold. This is useful for upgrading from one price plan to another one
+
+`SimplePurchase` model (an item which is paid once, not a subscription) has the following fields:
+
+* **paid** True if the product is paid (only for non-recurring transactions)
 
 `SubscriptionPurchase` model:
 * **due_payment_date** the date the next payment is requested for
