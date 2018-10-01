@@ -16,7 +16,6 @@
 * **grace_period** additional time period not to suspend the service after due payment date
 * **payment_period** How often to pay for automatic recurring transactions
 * **trial_period** Don't request a payment for the product during this period after the order
-* **subinvoice** used internally to prevent more than one payment for the same transaction
 
 `ProlongItem` model (manual prolongation of a manual mode subscription payment) has the following fields:
 
