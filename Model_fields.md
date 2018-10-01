@@ -13,7 +13,7 @@
 
 `SubscriptionItem` model (an item which is paid as a subscription, for example each month) has the following fields:
 
-* `subscription_reference` the payment processor's subscription active for this item. If `active_subscription is None` then the item is in manual subscription mode, that is it can be paid with manual payments
+* `subscription_reference` the payment processor's subscription active for this item. If `subscription_reference is None` (or what is the same `paid == False`) then the item is in manual subscription mode, that is it can be paid with manual payments
 * **grace_period** additional time period not to suspend the service after due payment date
 * **payment_period** How often to pay for automatic recurring transactions
 * **trial_period** Don't request a payment for the product during this period after the order
