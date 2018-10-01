@@ -24,6 +24,7 @@
 
 `Purchase` model:
 
+* **item** the item sold by this purchase
 * **creation_date** an `auto_now_add` field
 * **shipping** and **tax** shippin price and taxt for the purchase. For recurring transactions it means price per recurring period
 * **blocked** if the account is blocked for some misbehavior
