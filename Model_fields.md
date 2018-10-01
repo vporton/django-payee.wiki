@@ -40,5 +40,4 @@
 * `subscription_reference` the payment processor's subscription active for this item. If `subscription_reference is None` (or what is the same `paid == False`) then the item is in manual subscription mode, that is it can be paid with manual payments
 * **due_payment_date** the date the next payment is requested for
 * **payment_deadline** the very last payment date. The service may be disabled or terminated if past this date
-* **last_payment** the data when the last (recurring) payment happened
 * **trial** if we are in trial period (`False` for additional trial period added for 29, 30, 31 dates)
