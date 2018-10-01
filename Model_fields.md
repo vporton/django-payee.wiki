@@ -6,7 +6,6 @@
 
 `Item` model (something sold) has the following fields:
 
-* **creation_date** an `auto_now_add` field
 * **product** product reference
 * **product_qty** the quantity of the product (default `1`)
 * **blocked** if the account is blocked for some misbehavior
@@ -32,6 +31,7 @@
 
 `Purchase` model:
 
+* **creation_date** an `auto_now_add` field
 * **shipping** and **tax** shippin price and taxt for the purchase. For recurring transactions it means price per recurring period
 * **gratis** True if the service is offered for free
 * **reminders_sent** keeps which reminder emails were sent and which were not yet
