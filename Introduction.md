@@ -32,7 +32,7 @@ and create the view (TODO: Outdated here, see the `debits.debits_base.views` for
         item = SimpleItem.objects.create(product=product,
                                          currency='USD',  # optional
                                          price=17.99)
-        purchase = SimpleItem.objects.create(item=item)
+        purchase = SimplePurchase.objects.create(item=item)
         transaction = SimpleTransaction.objects.create(processor=processor, purchase=purchase)
         return form.make_purchase_from_form(hash, transaction)
 
