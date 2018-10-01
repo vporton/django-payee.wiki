@@ -8,7 +8,6 @@
 
 * **product** product reference
 * **product_qty** the quantity of the product (default `1`)
-* **blocked** if the account is blocked for some misbehavior
 * **currency** (usually `'USD'`) the payment currency. This field is ignored for manual mode recurring transactions
 * **price** price for the transaction. For recurring transactions it means price per recurring period
 
@@ -33,6 +32,7 @@
 
 * **creation_date** an `auto_now_add` field
 * **shipping** and **tax** shippin price and taxt for the purchase. For recurring transactions it means price per recurring period
+* **blocked** if the account is blocked for some misbehavior
 * **gratis** True if the service is offered for free
 * **reminders_sent** keeps which reminder emails were sent and which were not yet
 * **old_subscription** that purchase is automatically canceled when we receive a [notification](IPN) that our item is sold. This is useful for upgrading from one price plan to another one
