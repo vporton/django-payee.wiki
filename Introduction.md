@@ -25,8 +25,8 @@ and create the view (TODO: Outdated here, see the `debits.debits_base.views` for
         hash = request.POST.dict()
         # You may create or tweak `hash` variable instead of using HTML variables from the form (as described above)
         form = MyPayPalForm(request)
-        processor_id = payee.payee_base.processors.PAYMENT_PROCESSOR_PAYPAL
-        processor = payee.payee_base.models.PaymentProcessor.objects.get(pk=processor_id)
+        processor_id = debits.debits_base.processors.PAYMENT_PROCESSOR_PAYPAL
+        processor = debits.debits_base.models.PaymentProcessor.objects.get(pk=processor_id)
         product = Product.objects.get(pk=1)  # first create a Product model and store it's PK somewhere
         # SimpleItem class is for non-recurring payments
         item = SimpleItem.objects.create(product=product,
