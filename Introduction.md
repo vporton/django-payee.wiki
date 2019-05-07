@@ -1,4 +1,4 @@
-This is a short introduction of how to use Payee.
+This is a short introduction of how to use Debits.
 
 First you create a HTML form like this:
 
